@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' blob: data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Editor local de cianotipia: tramado (dither), ASCII y halftone con procesamiento 100% en navegador, sin red y limpieza de metadatos EXIF.">
+  <title>Cianotipia — Tramado, ASCII y Halftone</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=JetBrains+Mono:wght@400;600&family=Oswald:wght@500;600&family=Space+Grotesk:wght@400;500;600&family=Space+Mono&display=swap">
+  <link rel="stylesheet" href="./styles/main.css">
+  <script type="module" src="./src/main.js"></script>
+</head>
+<body>
+  <div class="app">
+    <section class="top" id="top">
+      <div class="bar">
+        <div class="brand">
+          <b>Cianotipia</b>
+          <a class="sig" id="sig" href="https://instagram.com/gabisalasok" target="_blank" rel="noopener noreferrer" aria-label="Gabriel Salas, Instagram @gabisalasok">
+            <span class="nm">Gabriel Salas</span><span class="ig">@gabisalasok</span>
+          </a>
+        </div>
+        <button class="btn primary" id="btnExport" type="button">Exportar PNG</button>
+      </div>
+      <div class="stage" id="stage">
+        <canvas id="cv" aria-label="Vista previa"></canvas>
+      </div>
+      <div class="meta">
+        <span class="mono" id="info"></span>
+        <button class="btn small" id="btnOrig" type="button">Mantén: ver original</button>
+      </div>
+      <p class="status" id="status" role="status" aria-live="polite"></p>
+    </section>
+
+    <main class="panel">
+      <div class="tabs" role="tablist" id="tabs">
+        <button class="tab" role="tab" data-tab="img" aria-selected="true">Imagen</button>
+        <button class="tab" role="tab" data-tab="tex" aria-selected="false">Trama</button>
+        <button class="tab" role="tab" data-tab="col" aria-selected="false">Color</button>
+        <button class="tab" role="tab" data-tab="adj" aria-selected="false">Ajustes</button>
+        <button class="tab" role="tab" data-tab="out" aria-selected="false">Salida</button>
+      </div>
+      <div id="panes"></div>
+    </main>
+  </div>
+</body>
+</html>

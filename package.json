@@ -1,0 +1,20 @@
+{
+  "name": "cianotipia",
+  "version": "1.0.0",
+  "description": "Editor local de cianotipia (tramado dither, ASCII y halftone) optimizado y endurecido por privacidad y seguridad.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": [
+    "cyanotype",
+    "dither",
+    "ascii-art",
+    "halftone",
+    "canvas",
+    "client-side",
+    "privacy"
+  ],
+  "license": "MIT"
+}
